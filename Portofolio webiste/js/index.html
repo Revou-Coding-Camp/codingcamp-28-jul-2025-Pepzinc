@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/Logo-Revou.png" alt="Logo Revou" class="logo">
+    <nav>
+      <button onclick="scrollToSection('home')">Home</button>
+      <button onclick="scrollToSection('our-profile')">Our Profile</button>
+      <button onclick="scrollToSection('portofolio')">Portofolio</button>
+      <button onclick="scrollToSection('message-us')">Message Us</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="welcome">
+      <h1>Hi <span id="nameDisplay">Fikri</span>, Welcome To Website RevoU</h1>
+      <p>Ini adalah website latihan pertama</p>
+      <h2>About Our Company</h2>
+      <p>RevoU adalah platform pendidikan yang menyediakan pelatihan intensif dalam bidang teknologi dan bisnis.</p>
+      <h2>Our Mission</h2>
+      <p>RevoU bertujuan untuk membantu individu mengembangkan keterampilan yang dibutuhkan untuk sukses di industri digital.</p>
+      <h2>Our Vision</h2>
+      <p>Menjadi lembaga pelatihan terkemuka yang menghubungkan talenta dengan peluang karir di era digital.</p>
+      <h3>Coding Camp Software Engineering</h3>
+    </section>
+
+    <section id="our-profile" class="headquarter">
+      <h2>Our Profile</h2>
+      <p>RevoU adalah lembaga pendidikan yang fokus pada pengembangan keterampilan digital. Kami menawarkan berbagai program pelatihan yang dirancang untuk mempersiapkan siswa menghadapi tantangan di dunia kerja modern.</p>
+      <p>Dengan pengajaran dari para ahli industri dan kurikulum yang relevan, kami berkomitmen untuk memberikan pendidikan berkualitas tinggi yang dapat diakses oleh semua orang.</p>
+      <p>RevoU juga memiliki komunitas yang aktif, di mana siswa dapat berinteraksi, berbagi pengalaman, dan membangun jaringan profesional.</p>
+      <p>Untuk informasi lebih lanjut, kunjungi Headquarter kami di Jakarta, Bandung, dan Surabaya.</p>
+      <h2>Our Headquarter</h2>
+      <div class="cities">
+    <div class="city">
+      <img src="images/jakarta.jpg" alt="Jakarta" class="city-img">
+      <p>Jakarta</p>
+    </div>
+    <div class="city">
+      <img src="images/bandung.jpg" alt="Bandung" class="city-img">
+      <p>Bandung</p>
+    </div>
+    <div class="city">
+      <img src="images/surabaya.jpg" alt="Surabaya" class="city-img">
+      <p>Surabaya</p>
+    </div>
+  </div>
+</section>
+
+<section id="portofolio" class="portofolio">
+  <h2>Our Portofolio</h2>
+  <div class="portofolio-grid">
+    <div class="project">
+      <img src="images/project1.jpg" alt="Project 1">
+      <p>Project 1</p>
+    </div>
+    <div class="project">
+      <img src="images/project2.jpg" alt="Project 2">
+      <p>Project 2</p>
+    </div>
+    <div class="project">
+      <img src="images/project3.jpg" alt="Project 3">
+      <p>Project 3</p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="message-us" class="message-us">
+      <h2>Message Us</h2>
+      <form id="contactForm">
+        <label>Nama: <input type="text" id="name" required></label><br>
+        <label>Tanggal Lahir: <input type="date" id="tanggalLahir" required></label><br>
+        <label>Jenis Kelamin:
+          <input type="radio" name="gender" value="Laki-Laki" required>Laki-Laki
+          <input type="radio" name="gender" value="Perempuan">Perempuan
+        </label><br>
+        <label>Pesan:<br><textarea id="message" required></textarea></label><br>
+        <button type="submit">Submit</button>
+        <div id="formOutput"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dibuat Sebagai Penugasan Coding Camp RevoU</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
